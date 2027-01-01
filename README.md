@@ -1,8 +1,8 @@
 Cisco Networking Projects
 
-There are two projects in this repository a inter-VLAN routing project and a Single Area OSPF Project
+There are three projects in this repository a inter-VLAN routing project, a Single Area OSPF Project and a project using DHCP, OSPF and a DNS server
 
-Both of these projects were created using Cisco Packet Tracer
+All of these projects were created using Cisco Packet Tracer
 
 I am an student working on my Associates degree for IT Cybersecurity I earned the CCNA and want to demonstrate the skills I learned here
 
